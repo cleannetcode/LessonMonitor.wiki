@@ -1,3 +1,5 @@
+https://drive.google.com/file/d/1pd6KBa8J2Rkils5xCrgQpIJ-X3a7oL9e/view?usp=sharing - ссылка на рисунки о проекте
+
 Архитектура системы:
 
 1) (БОТ) Воркер сервис, который выступает в качестве бота для Youtube. За основу бота взята работа (https://github.com/TheCodcher/YouTubeChatBot)
